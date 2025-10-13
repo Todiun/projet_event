@@ -1,4 +1,6 @@
 class CreateAttendances < ActiveRecord::Migration[8.0]
+  
+  #unique customer id
   def change
     create_table :attendances do |t|
       t.string :stripe_customer_id

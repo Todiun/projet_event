@@ -63,3 +63,9 @@ group :test do
 end
 
 gem "faker", "~> 3.5"
+
+gem "dotenv", "~> 3.1"
+
+gem "letter_opener", "~> 1.10"
+
+gem "dotenv-rails", "~> 3.1"
