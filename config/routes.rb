@@ -2,7 +2,8 @@ Rails.application.routes.draw do
   
   root 'static_pages#index'
 
-  
+  get "manifest" => "rails/pwa#manifest", as: :pwa_manifest
+  get "service-worker" => "rails/pwa#service_worker", as: :pwa_service_worke
   get "static_pages/index"
   get "static_pages/secret"
   devise_for :users

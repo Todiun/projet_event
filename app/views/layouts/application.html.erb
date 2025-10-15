@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<%= tag.link rel: "manifest", href: pwa_manifest_path(format: :json) %>
 <html>
   <head>
     <title><%= content_for(:title) || "Eventbrite" %></title>
